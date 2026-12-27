@@ -1,4 +1,4 @@
-# ✨ AndyFX
+# <img src="logo.svg" alt="" width="36" height="36" align="top"> AndyFX
 
 [![Release](https://img.shields.io/github/v/release/aherrick/andy-fx)](https://github.com/aherrick/andy-fx/releases)
 [![Tests](https://github.com/aherrick/andy-fx/actions/workflows/test.yml/badge.svg?branch=main)](https://github.com/aherrick/andy-fx/actions/workflows/test.yml)
