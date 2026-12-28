@@ -36,7 +36,7 @@ jobs:
       # Pin the page to this release and swap Tailwind's in-browser compiler for prebuilt CSS
       - run: |
           mkdir _site
-          cp og.png logo.svg _site/
+          cp og.png logo.svg favicon.ico favicon.svg _site/
           sed -e "s#andy-fx@[^/]*/#andy-fx@${VERSION}/#g" \
               -e 's#<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>#<link rel="stylesheet" href="tailwind.css">#' \
               index.html > _site/index.html
