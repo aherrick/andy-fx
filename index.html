@@ -218,9 +218,20 @@
       </div>
     </section>
 
-    <footer class="border-t border-white/5 py-8 text-center text-sm text-slate-500">
-      AndyFX · MIT License · <a href="https://github.com/aherrick/andy-fx" class="text-slate-400 hover:text-white">GitHub</a>
-      <p class="mt-2">Made with ❤️ by <a href="https://x.com/andrew_herrick" class="text-slate-400 hover:text-white">@andrew_herrick</a></p>
+    <!-- The same footer as domicilecloud.solutions, in this page's colors -->
+    <footer class="flex flex-col items-center justify-between gap-4 border-t border-white/5 py-7 text-sm text-slate-400 md:flex-row">
+      <div class="flex flex-col items-center gap-3 max-md:text-center md:flex-row">
+        <img src="https://domicilecloud.solutions/favicon.svg" alt="" class="size-9">
+        <div>
+          <p><a href="https://domicilecloud.solutions/" target="_blank" rel="noopener" class="font-semibold text-white hover:underline">Domicile Cloud Solutions LLC</a></p>
+          <p>Built with ❤️ by <a href="https://x.com/andrew_herrick" target="_blank" rel="noopener" class="text-indigo-300 hover:underline">@andrew_herrick</a></p>
+        </div>
+      </div>
+      <div class="flex items-center gap-5">
+        <a href="https://github.com/aherrick/andy-fx" class="hover:text-white">GitHub</a>
+        <a href="https://github.com/aherrick/andy-fx/blob/main/LICENSE" class="hover:text-white">MIT License</a>
+        <span>© <span id="year">2027</span></span>
+      </div>
     </footer>
   </div>
 
@@ -236,6 +247,7 @@
     const dates = r => shortDate(r.start) + (r.end > r.start ? ' – ' + shortDate(r.end) : '');
     const holidayLabel = r => `${LABELS[r.theme].split(' ')[0]} ${r.name}`;
     const regionNames = new Intl.DisplayNames(undefined, { type: 'region' });
+    $('year').textContent = new Date().getFullYear();
     const DEFAULTS = { theme: 'auto', country: 'auto', intensity: 'normal', fallback: 'seasonal' };
     const fx = new AndyFX(DEFAULTS).start();
 
